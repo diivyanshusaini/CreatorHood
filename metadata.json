@@ -1,0 +1,6 @@
+{
+  "name": "Creatorhood",
+  "description": "India's creator-first community and brand collaboration workspace for tracking campaigns, deliverables, and INR escrow payouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
